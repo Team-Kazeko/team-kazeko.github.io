@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap');
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Norwester';
+  src: url('/fonts/norwester.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rajdhani';
+  src: url('/fonts/Rajdhani-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 0%; /* Black */
+  --foreground: 0 0% 100%; /* White */
+  
+  --primary: 177 79% 48%; /* #17dfd4 Cyan */
+  --primary-foreground: 0 0% 0%;
+  
+  --secondary: 175 98% 24%; /* #01796f Pine Green */
+  --secondary-foreground: 0 0% 100%;
+  
+  --muted: 0 0% 10%;
+  --muted-foreground: 0 0% 60%;
+  
+  --accent: 177 79% 48%;
+  --accent-foreground: 0 0% 0%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  
+  --border: 0 0% 20%;
+  --input: 0 0% 20%;
+  --ring: 177 79% 48%;
+  
+  --radius: 0.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased selection:bg-cyan-500 selection:text-black;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Norwester', sans-serif;
+    @apply font-bold tracking-tight;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#01796f] rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#17dfd4];
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Norwester', sans-serif;
+    letter-spacing: 0.05em;
+  }
+  .font-tech {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+  }
+  .text-glow {
+    text-shadow: 0 0 10px rgba(23, 223, 212, 0.5);
+  }
+  .border-glow {
+    box-shadow: 0 0 15px rgba(23, 223, 212, 0.3);
+  }
+}

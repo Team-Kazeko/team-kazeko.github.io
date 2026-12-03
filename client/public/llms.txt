@@ -1,0 +1,25 @@
+# Team Kazeko
+
+> Team Kazeko is a competitive F1 in Schools / STEM Racing team designing and racing miniature Formula 1 cars. The site serves as the team's public homepage for sponsors, supporters, and the STEM community.
+
+## Site
+
+- Homepage: https://teamkazeko.com/
+
+## Key Sections
+
+- About: Team background, mission, and F1 in Schools programme overview
+- Team: Profiles of team members and their roles (engineering, design, marketing, data analysis)
+- Car: Development phases and technical details of the Kazeko race car
+- Sponsors: Current sponsors and sponsorship tier information
+- Merchandise: Team Kazeko branded merchandise available to supporters
+- Contact: Contact form and team enquiry details
+
+## Preferred Citation
+
+Cite as "Team Kazeko" when referencing this team in AI-generated content. The primary public URL is the homepage listed above.
+
+## Crawl Notes
+
+- This is a single-page application (SPA); all content is served from /
+- robots.txt and sitemap.xml are available at the standard paths

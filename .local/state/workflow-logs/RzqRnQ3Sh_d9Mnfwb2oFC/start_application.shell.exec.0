@@ -1,0 +1,155 @@
+[1G[0K⠙[1G[0K
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K⠙[1G[0KSyncing team members...
+7:42:40 PM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 8 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+7:42:57 PM [express] GET /api/team 200 in 32ms :: [{"id":14,"name":"Rishwanth R.","role":"Team Manager","bio":"Leads the team vision and project management.","imageUrl":"/images/rishwanth.jpg","order":1},{"id":15,"name":"Sangeeth L.","role":"CAD Lead","bio":"Responsible for 3D modeling and aerodynamic design.","imageUrl":"/images/sangeeth.jpg","order":2},{"id":16,"name":"Harit K.","role":"Manufacturing Lead","bio":"Oversees the fabrication and assembly of the car.","imageUrl":"/images/harit.jpg","order":3},{"id":17,"name":"Vamsi K.","role":"Public Relations","bio":"Manages team communications and sponsor relations.","imageUrl":"/images/vamsi.jpg","order":4}]
+7:42:57 PM [express] GET /api/phases 200 in 29ms :: [{"id":1,"phase":"Phase 1 - Hayate 11","title":"Aerodynamic Baseline","description":"Our first complete design iteration, focused on establishing an aerodynamic baseline. Features a streamlined nose and integrated curved side pods.","sketchUrl":"/images/gallery/hayate-11/sketches/1.jpeg","cadUrl":"/images/gallery/hayate-11/cad/1.png","cfdUrl":"/images/gallery/hayate-11/cfd/1.png","order":1},{"id":2,"phase":"Phase 2 - Hayate 12","title":"Refinement & Flow","description":"Refined aerodynamic iteration developed from Phase 1 testing. Front wing geometry was modified to improve airflow direction and reduce wheel-induced turbulence.","sketchUrl":"/images/gallery/hayate-12/sketches/1.jpeg","cadUrl":"/images/gallery/hayate-12/cad/1.png","cfdUrl":"/images/gallery/hayate-12/cfd/1.png","order":2},{"id":3,"phase":"Phase 3 - Hayate 13","title":"Final Competition Model","description":"The final polished design. The oval-shaped, curved rear wing allows air to move more naturally across its surface, reducing turbulence.","sketchUrl":"/images/gallery/hayate-13/sketches/1.jpeg","cadUrl":"/images/gallery/hayate-13/cad/1.png","cfdUrl":"/images/gallery/hayate-13/cfd/1.png","order":3}]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:45:35 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:45:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/hooks/use-team.ts[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:45:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:45:53 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:46:01 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m7:46:22 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m [33m(x4)[39m
