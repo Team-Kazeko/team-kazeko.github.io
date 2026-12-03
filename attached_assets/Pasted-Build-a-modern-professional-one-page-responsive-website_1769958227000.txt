@@ -1,0 +1,191 @@
+Build a modern, professional one-page responsive website for an F1 in Schools / STEM Racing team called Team Kazeko.
+The website should visually match the attached portfolio pages and team branding exactly.
+
+1. Overall Style & Layout
+
+Dark, high-contrast theme with a black background
+
+Clean, technical, motorsport-inspired design
+
+Use cyan accents for highlights, buttons, headings, and dividers
+
+Minimalist layout with strong section separation
+
+Smooth scrolling and subtle hover animations
+
+Mobile-friendly and fully responsive
+
+2. Color Scheme (Must Match Portfolio)
+
+Use these exact colors:
+
+Black: #000000 (background)
+
+Cyan: #17dfd4 (primary accent, buttons, highlights)
+
+Pine Green: #01796f (secondary accent, cards, dividers)
+
+White: #ffffff (text and contrast)
+
+Use cyan sparingly for emphasis to keep the site clean and professional.
+
+3. Typography
+
+Headings: Bold, modern sans-serif (similar to Norwester)
+
+Subheadings: Clean technical font (Rajdhani-style)
+
+Body text: Simple and readable (Open Sans-style)
+
+White text on dark background with cyan highlights
+
+4. Website Sections (Order Matters)
+Hero Section
+
+Full-screen landing section
+
+Title: TEAM KAZEKO
+
+Tagline: “Driven by Wind, Built to Win”
+
+Subtle background animation or gradient using cyan tones
+
+Call-to-action button: View Our Journey
+
+About the Team
+
+Explain the meaning of Kazeko (wind child – speed, freedom, airflow)
+
+Mention Japanese inspiration and engineering mindset
+
+Short, clean paragraph
+
+Team Members
+
+Card-based layout
+
+Include:
+
+Name
+
+Role (Team Manager, CAD Lead, etc.)
+
+Rounded cards with cyan borders on hover
+
+Car Design & Development
+
+Split into three phases, matching the portfolio:
+
+Phase 1 – Hayate 11
+
+Hand-drawn sketch
+
+Early CAD model
+
+CFD visuals
+
+Short explanation of baseline design
+
+Phase 2 – Hayate 12
+
+Refined sketches
+
+Improved CAD
+
+CFD improvements shown
+
+Short explanation of refinements
+
+Phase 3 – Hayate 13 (Final)
+
+Final sketch
+
+Final CAD model
+
+CFD visuals
+
+Highlight:
+
+Curved front wing
+
+Oval, curved rear wing
+
+Cleaner airflow
+
+Reduced lift
+
+Narrower wake
+
+This section should look the most premium
+
+Car Livery
+
+Show top and side view images
+
+Explain:
+
+Cyan & black base
+
+Decals aligned with airflow direction
+
+Minimal, race-focused styling
+
+Keep description short and professional
+
+Team Identity
+
+Logo showcase
+
+Color palette display
+
+Typography explanation
+
+Uniform preview
+
+Clean grid layout
+
+Sponsors Section
+
+Placeholder sponsor cards
+
+Text: “Proudly supported by our partners”
+
+Space for logos
+
+Contact & Socials
+
+Instagram handle: @team.kazeko
+
+Email: team.kazeko@gmail.com
+
+Clean icon-based layout
+
+5. Interactions & Effects
+
+Smooth scroll navigation
+
+Hover glow effect using cyan
+
+Card lift animation on hover
+
+Section fade-in on scroll
+
+6. Tech Stack
+
+Use HTML, CSS, and JavaScript
+
+No heavy frameworks
+
+Clean, well-commented code
+
+Easy to edit content later
+
+7. Tone
+
+Professional
+
+Engineering-focused
+
+Confident but clean
+
+Suitable for judges, sponsors, and competitions
